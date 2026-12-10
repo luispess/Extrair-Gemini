@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Code Extractor",
+  "description": "Backend service to extract code blocks from Gemini conversations and links, sanitize paths, and export as individual files or ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
